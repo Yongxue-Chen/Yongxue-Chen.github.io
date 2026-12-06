@@ -25,9 +25,9 @@ test("publications use one consistent collapsible layout", async ({ page }) => {
   const entries = page.locator(".publications ol.bibliography li");
   await expect(entries).toHaveCount(15);
   const abstracts = page.locator(".publications .abstract.hidden");
-  await expect(abstracts).toHaveCount(14);
+  await expect(abstracts).toHaveCount(15);
   for (const abstract of await abstracts.all()) await expect(abstract).toBeHidden();
-  await expect(page.locator(".links a.abstract.btn")).toHaveCount(14);
+  await expect(page.locator(".links a.abstract.btn")).toHaveCount(15);
   await expect(page.locator(".links a.abstract.btn .lang-en").first()).toHaveText("Abstract");
   const paperLinks = page.locator(".publications .links a.btn", { hasText: "Paper" });
   await expect(paperLinks.first()).toHaveAttribute("target", "_blank");
