@@ -28,7 +28,7 @@ requireMatch(config, /^footer_fixed: false$/m, "The footer must not obscure page
 requireMatch(config, /^serve_og_meta: true\b/m, "Open Graph metadata must stay enabled.");
 requireMatch(config, /^serve_schema_org: true\b/m, "Schema.org metadata must stay enabled.");
 requireMatch(config, /fonts: "\/assets\/css\/system-fonts\.css"/, "The site must not load unused render-blocking web fonts.");
-requireMatch(home, /14 peer-reviewed journal articles/, "The homepage publication count is missing from the prose.");
+requireMatch(home, /15 peer-reviewed journal articles/, "The homepage publication count is missing from the prose.");
 if (/granted Chinese invention patents|中国发明专利/.test(home)) throw new Error("The homepage profile must not mention the patent count.");
 if (/class="home-stat/.test(home)) throw new Error("Homepage metrics must remain in prose, not cards.");
 requireMatch(home, /Selected Publications/, "The homepage selected-publications heading is missing.");

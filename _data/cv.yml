@@ -163,6 +163,13 @@ sections:
         date: "2021"
         url: https://doi.org/10.1007/s11431-021-1836-7
 
+      - title: "Singularity-controlled scalar fields for topology-toolpath co-optimization of continuous fiber-reinforced composites"
+        group: Co-authored
+        group_zh: 合作作者
+        subtitle: "Z. Huang, T. Liu, Y. Tian, N. Dutta, <strong>Y. Chen</strong>, Z. Zou, and C. C. L. Wang. <em>Composites Part B: Engineering</em>."
+        date: "2026"
+        url: https://doi.org/10.1016/j.compositesb.2026.114436
+
       - title: "Co-Optimization of Structure and Manufacturable Semi-Continuous Layers for Laminated Composites"
         group: Co-authored
         group_zh: 合作作者
