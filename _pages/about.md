@@ -72,6 +72,9 @@ I am a PhD candidate at the University of Manchester. My research spans **roboti
 
 <h3><span class="lang-en">Selected Publications</span><span class="lang-zh">代表性论文</span></h3>
 
+<p class="lang-en">I have authored 15 peer-reviewed journal articles, including papers published in <em>ACM TOG</em> (SIGGRAPH Asia), <em>RCIM</em>, <em>IEEE T-ASE</em>, and <em>CAD</em>.</p>
+<p class="lang-zh">已撰写 15 篇同行评审期刊论文，其中包括发表于 <em>ACM TOG</em> (SIGGRAPH Asia)、<em>RCIM</em>、<em>IEEE T-ASE</em> 和 <em>CAD</em> 的论文。</p>
+
 <div class="pub-item">
   <a href="https://dl.acm.org/doi/10.1145/3842560">Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing</a>
   <div class="pub-authors"><strong>Yongxue Chen</strong>, Tao Liu, Aoran Lyu, Yu Jiang, Neelotpal Dutta, Charlie C. L. Wang</div>
