@@ -93,7 +93,7 @@ sections:
         alt: "Posture optimization for robotic flat-end milling"
         meta_en: "ASME JMSE · 2023 · Shanghai Jiao Tong University"
         meta_zh: "ASME JMSE · 2023 · 上海交通大学"
-        title_en: "Tool Orientation and Redundancy Co-Optimization for Robotic Flat-End Milling"
+        title_en: "Posture Co-Optimization<br> for Robotic Flat-End Milling"
         title_zh: "机器人平底刀铣削的刀具姿态与冗余协同优化"
         summary_en: "The method concurrently plans tool orientation and robot functional redundancy for robotic flat-end milling. Sequential quadratic programming balances machining width and toolpath smoothness while enforcing joint limits and gouging avoidance, producing feasible, smooth postures for complex-surface machining."
         summary_zh: "该方法面向机器人平底刀铣削，协同规划刀具姿态与机器人功能冗余自由度。采用序列二次规划平衡加工宽度和刀具路径平滑性，同时满足关节限位与过切避免约束，为复杂曲面加工生成可行且平滑的机器人位姿。"
