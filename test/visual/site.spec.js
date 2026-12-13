@@ -59,6 +59,9 @@ test("projects use the requested card rows and embedded videos", async ({ page }
   await expect(page.locator(".project-media iframe")).toHaveCount(1);
   await expect(page.locator(".project-meta")).toHaveCount(8);
   await expect(page.locator(".project-card").first().locator(".project-meta .lang-en")).toHaveText("ACM TOG (SIGGRAPH Asia 2026)The University of Manchester");
+  const hybridProjects = page.locator(".project-section").first();
+  await expect(hybridProjects.getByRole("heading", { name: "Neural Field Optimization for Distortion-Aware Process Planning" })).toBeVisible();
+  await expect(hybridProjects.getByRole("heading", { name: "Inverse Operation Planning for Complex 3D Shapes" })).toBeVisible();
   const projectMediaRatio = await page.locator(".project-media").first().evaluate((media) => {
     const box = media.getBoundingClientRect();
     return box.width / box.height;
@@ -73,13 +76,25 @@ test("projects use the requested card rows and embedded videos", async ({ page }
   const planning = page.locator(".project-section").nth(2);
   await expect(planning.getByRole("heading", { name: "Path & Velocity Planning" })).toBeVisible();
   await expect(planning.locator(".project-card")).toHaveCount(2);
-  const speedPlanning = planning.locator(".project-card").nth(1);
+  const speedPlanning = planning.locator(".project-card").first();
   await expect(speedPlanning.getByRole("heading", { name: "Fast Time-Optimal Speed Planning with Jerk Limits" })).toBeVisible();
   await expect(speedPlanning.getByRole("img", { name: /Optimized path speed/ })).toBeVisible();
   await expect(speedPlanning.locator(".project-meta, .project-links")).toHaveCount(0);
+  await expect(speedPlanning.locator(".project-summary.lang-en")).toContainText("verifiable global optimality guarantees");
   const sectionHeadingStyle = await page.locator(".project-section-heading").first().evaluate((node) => getComputedStyle(node));
   expect(sectionHeadingStyle.borderLeftWidth).toBe("4px");
   expect(sectionHeadingStyle.backgroundImage).not.toBe("none");
+
+  const asmeMetadata = page.locator(".project-meta .lang-en").filter({ hasText: "ASME JMSE" });
+  for (const width of [1024, 1280]) {
+    await page.setViewportSize({ width, height: 900 });
+    const fitsOnOneLine = await asmeMetadata.evaluate((row) => {
+      const fields = Array.from(row.children, (field) => field.getBoundingClientRect());
+      const tops = fields.map((field) => field.top);
+      return Math.max(...tops) - Math.min(...tops) < 1 && row.scrollWidth <= row.parentElement.clientWidth + 1;
+    });
+    expect(fitsOnOneLine, `ASME metadata should fit at ${width}px`).toBe(true);
+  }
 });
 
 test("CV uses a sticky desktop index and places research experience after education", async ({ page }) => {

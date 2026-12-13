@@ -76,6 +76,13 @@ nav_order: 2
   }
   html[data-lang="en"] .project-meta .lang-en,
   html[data-lang="zh"] .project-meta .lang-zh { display: inline-flex; }
+  .project-grid--three .project-meta { container-type: inline-size; }
+  .project-grid--three .project-meta .lang-en {
+    font-size: clamp(0.625rem, 3.55cqi, 0.72rem);
+    letter-spacing: normal;
+    column-gap: 0.24em;
+  }
+  .project-grid--three .project-meta .lang-en .project-year { gap: 0.25em; }
   .project-meta .project-journal { white-space: nowrap; }
   .project-meta .project-year {
     display: inline-flex; align-items: baseline; gap: 0.38em; white-space: nowrap;
@@ -105,7 +112,7 @@ nav_order: 2
   .project-links a:hover {
     border-color: var(--global-theme-color); color: var(--global-theme-color); text-decoration: none;
   }
-  @media (max-width: 900px) {
+  @media (max-width: 1023px) {
     .project-grid--three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 640px) {

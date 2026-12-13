@@ -66,7 +66,7 @@ requireMatch(projectsData, /video_id: "HE7gqaH4Iv0"/, "The field-optimization em
 requireMatch(projectsData, /https:\/\/youtu\.be\/HE7gqaH4Iv0/, "The field-optimization project video link is missing.");
 requireMatch(papersBib, /video\s*=\s*\{https:\/\/youtu\.be\/HE7gqaH4Iv0\}/, "The field-optimization publication video link is missing.");
 requireMatch(projectsData, /meta_en: "ACM TOG \(SIGGRAPH Asia 2026\)/, "The first project conference status is missing.");
-requireMatch(projectsData, /Inverse Operation-Based Planning for Hybrid Manufacturing/, "The inverse-operation project title is missing.");
+requireMatch(projectsData, /Inverse Operation Planning for Complex 3D Shapes/, "The inverse-operation project title is missing.");
 requireMatch(projectsData, /Robot Trajectory Optimization for Manufacturing/, "The manufacturing trajectory optimization section title is missing.");
 requireMatch(projectsPage, /project-journal[\s\S]*?white-space: nowrap;/, "Project journal names must remain on one line.");
 requireMatch(projectsPage, /post-header \{ margin-bottom: 3rem !important; \}/, "The Projects title needs more space below it.");
