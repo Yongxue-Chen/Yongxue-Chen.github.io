@@ -322,9 +322,21 @@ sections:
   - name: Academic Service
     name_zh: 学术服务
     items:
-      - title: Reviewer for international journals and conferences
-        title_zh: 担任国际期刊与会议审稿人
-        subtitle: "ACM SIGGRAPH Asia; <em>IEEE Transactions on Visualization and Computer Graphics</em>; <em>IEEE/ASME Transactions on Mechatronics</em>; <em>Robotics and Computer-Integrated Manufacturing</em>; <em>Computer-Aided Design</em>; <em>Journal of Manufacturing Processes</em>"
+      - group: Reviewer
+        group_zh: 审稿人
+        title: Robotics & Automation
+        title_zh: 机器人与自动化
+        subtitle: "<em>IEEE Transactions on Automation Science and Engineering</em>; <em>IEEE/ASME Transactions on Mechatronics</em>"
+      - group: Reviewer
+        group_zh: 审稿人
+        title: Manufacturing
+        title_zh: 先进制造
+        subtitle: "<em>Robotics and Computer-Integrated Manufacturing</em>; <em>Journal of Manufacturing Processes</em>"
+      - group: Reviewer
+        group_zh: 审稿人
+        title: Graphics & Geometry
+        title_zh: 图形学与几何设计
+        subtitle: "ACM SIGGRAPH Asia; <em>IEEE Transactions on Visualization and Computer Graphics</em>; <em>Computer-Aided Design</em>"
 
   - name: Technical Expertise
     name_zh: 专业技能
