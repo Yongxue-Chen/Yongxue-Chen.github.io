@@ -57,7 +57,7 @@ test("projects use the requested card rows and embedded videos", async ({ page }
   await expect(page.locator(".project-media iframe")).toHaveCount(0);
   await page.locator(".project-video-trigger").first().click();
   await expect(page.locator(".project-media iframe")).toHaveCount(1);
-  await expect(page.locator(".project-meta")).toHaveCount(8);
+  await expect(page.locator(".project-meta")).toHaveCount(9);
   await expect(page.locator(".project-card").first().locator(".project-meta .lang-en")).toHaveText("ACM TOG (SIGGRAPH Asia 2026)The University of Manchester");
   const hybridProjects = page.locator(".project-section").first();
   await expect(hybridProjects.getByRole("heading", { name: "Neural Field Optimization for Distortion-Aware Process Planning" })).toBeVisible();
@@ -79,7 +79,9 @@ test("projects use the requested card rows and embedded videos", async ({ page }
   const speedPlanning = planning.locator(".project-card").first();
   await expect(speedPlanning.getByRole("heading", { name: "Fast Time-Optimal Speed Planning with Jerk Limits" })).toBeVisible();
   await expect(speedPlanning.getByRole("img", { name: /Optimized path speed/ })).toBeVisible();
-  await expect(speedPlanning.locator(".project-meta, .project-links")).toHaveCount(0);
+  await expect(speedPlanning.locator(".project-meta .lang-en")).toHaveText("2026Shanghai Jiao Tong University");
+  await expect(speedPlanning.locator(".project-meta .lang-zh")).toHaveText("2026上海交通大学");
+  await expect(speedPlanning.locator(".project-links")).toHaveCount(0);
   await expect(speedPlanning.locator(".project-summary.lang-en")).toContainText("verifiable global optimality guarantees");
   const sectionHeadingStyle = await page.locator(".project-section-heading").first().evaluate((node) => getComputedStyle(node));
   expect(sectionHeadingStyle.borderLeftWidth).toBe("4px");

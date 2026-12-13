@@ -110,6 +110,8 @@ sections:
         media: "/assets/img/project_preview/TimeOptimalSpeedProfile.png"
         media_class: "project-media-contain"
         alt: "Optimized path speed and normalized joint velocity, acceleration, jerk, and torque along the path"
+        meta_en: "2026 · Shanghai Jiao Tong University"
+        meta_zh: "2026 · 上海交通大学"
         title_en: "Fast Time-Optimal Speed Planning with Jerk Limits"
         title_zh: "考虑跃度约束的快速时间最优速度规划"
         summary_en: "The algorithm computes time-optimal speed profiles under jerk limits. It was the fastest among the methods compared on every benchmark instance evaluated on the same discretization grid, and provides verifiable global optimality guarantees for the discretized problem."
