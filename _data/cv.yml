@@ -347,8 +347,8 @@ sections:
         subtitle_zh: PyTorch、神经场与隐式神经表示、可微仿真与优化、GPU/CUDA 计算
       - title: Robotics
         title_zh: 机器人
-        subtitle: Motion and trajectory planning, kinematic redundancy resolution, time-optimal speed planning, ROS, UR and ABB industrial robots
-        subtitle_zh: 运动与轨迹规划、运动学冗余求解、时间最优速度规划、ROS、UR 与 ABB 工业机器人
+        subtitle: Motion and trajectory planning, redundancy resolution, ROS, UR and ABB robots
+        subtitle_zh: 运动与轨迹规划、冗余求解、ROS、UR 与 ABB 机器人
       - title: Intelligent Manufacturing
         title_zh: 智能制造
         subtitle: Hybrid additive-subtractive manufacturing, multi-axis 3D printing, carbon-fiber printing, robotic machining, CAD/CAM, finite element analysis
