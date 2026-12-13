@@ -11,8 +11,8 @@ sections:
         title_zh: 生产与制造工程，博士
         subtitle: Digital Manufacturing Lab, The University of Manchester, UK
         subtitle_zh: Digital Manufacturing Lab，曼彻斯特大学，英国
-        date: Sept 2023 – Feb 2027 (expected)
-        date_zh: 2023.09 – 2027.02（预计）
+        date: Sept 2023 – Mar 2027 (expected)
+        date_zh: 2023.09 – 2027.03（预计）
         details:
           - "Supervisor: Prof. Charlie C. L. Wang"
           - "Research focus: robot-assisted manufacturing, hybrid additive-subtractive manufacturing, multi-axis 3D printing, carbon-fiber printing, and process planning"
@@ -52,36 +52,45 @@ sections:
     more_label: View Projects →
     more_label_zh: 查看项目页面 →
     items:
-      - title: Hybrid Additive-Subtractive Manufacturing
-        title_zh: 增减材复合制造
+      - title: Process Planning for Hybrid Additive–Subtractive Manufacturing
+        title_zh: 增减材混合制造过程规划
         subtitle: The University of Manchester
         subtitle_zh: 曼彻斯特大学
         date: May 2024 – May 2026
         date_zh: 2024.05 – 2026.05
         details:
-          - Developed a scalable, distortion-aware neural-field framework that jointly optimizes fabrication sequences, support material, and tool configurations for hybrid manufacturing.
-          - Developed inverse-operation-based planning for interleaved AM and SM processes, with a theoretical guarantee of automatically fabricating arbitrary shapes exactly.
+          - Developed a scalable neural-field framework for distortion-aware process planning that jointly optimizes fabrication sequences, support material, and tool configurations.
+          - Developed an inverse-operation planner for interleaved additive and subtractive operations, with a theoretical guarantee of exact fabrication under the planning model.
         details_zh:
-          - 构建可扩展且考虑变形的神经场框架，联合优化复合制造的制造序列、支撑材料与刀具配置。
-          - 构建基于逆向操作的增减材交替规划方法，并从理论上保证能够自动、精确地制造任意形状。
+          - 开发可扩展的神经场过程规划方法，在考虑结构变形的同时联合优化制造工序、支撑材料和刀具配置。
+          - 开发基于逆向操作的增减材交替工序规划方法，并在规划模型下给出精确制造的理论保证。
 
-      - title: Trajectory Co-Optimization for Robot-Assisted Manufacturing
-        title_zh: 面向机器人辅助制造的轨迹协同优化
+      - title: Robot Trajectory Optimization for Manufacturing
+        title_zh: 面向制造的机器人轨迹优化
         subtitle: The University of Manchester · Shanghai Jiao Tong University
         subtitle_zh: 曼彻斯特大学 · 上海交通大学
         date: Oct 2021 – May 2024
         date_zh: 2021.10 – 2024.05
         details:
-          - Developed scalable concurrent planning of tool orientations, kinematic redundancy, and waypoint timing for AM and SM in single- and multi-robot systems.
-          - Developed direct 6-DoF toolpath planning for robotic flank milling by jointly optimizing machining accuracy, path smoothness, and robot stiffness.
-          - Developed tool-orientation and redundancy co-optimization for robotic flat-end milling under machining-width, joint-limit, and gouging-avoidance constraints.
+          - Developed scalable methods to jointly optimize tool orientation, kinematic redundancy, and motion speed for manufacturing tasks in single- and multi-robot systems.
+          - Developed 6-DoF flank-milling toolpaths that balance machining accuracy, path smoothness, and robot stiffness, and co-optimized tool orientation and redundancy for robotic flat-end milling under machining and joint constraints.
         details_zh:
-          - 面向单机器人和多机器人系统中的 AM 与 SM，构建工具姿态、运动学冗余自由度及路径点时间的可扩展协同规划方法。
-          - 面向机器人侧铣直接规划六自由度刀具路径，联合优化加工精度、路径平滑性与机器人刚度。
-          - 面向机器人平底刀铣削协同优化刀具姿态与冗余自由度，同时满足加工宽度、关节限位及过切避免约束。
+          - 面向单机器人和多机器人制造任务，开发可扩展方法联合优化工具姿态、运动学冗余与运动速度。
+          - 为机器人侧铣规划兼顾加工精度、路径平滑性与机器人刚度的六自由度刀具路径，并在加工与关节约束下协同优化平底刀铣削的刀具姿态和冗余自由度。
 
-      - title: Geometric Algebra for Manufacturing Geometry
-        title_zh: 基于几何代数的制造几何建模
+      - title: Path & Velocity Planning
+        title_zh: 路径与速度规划
+        subtitle: Shanghai Jiao Tong University
+        subtitle_zh: 上海交通大学
+        details:
+          - "<strong>2026</strong> · Developed a time-optimal speed planner under jerk limits. It was the fastest among the compared methods on every shared-grid benchmark instance and provides verifiable global optimality guarantees for the discretized problem."
+          - "<strong>Jul 2019 – Sept 2020</strong> · Developed collision-free trajectory planning from sparse waypoints, combining a smooth path with a jerk-constrained speed profile."
+        details_zh:
+          - "<strong>2026</strong> · 开发跃度约束下的时间最优速度规划算法，在相同离散网格的所有对比算例中求解最快，并为离散问题提供可验证的全局最优保证。"
+          - "<strong>2019.07 – 2020.09</strong> · 开发基于稀疏路点的无碰撞轨迹规划方法，结合平滑路径与满足跃度约束的速度曲线。"
+
+      - title: Computational Geometry & Geometric Algebra
+        title_zh: 计算几何与几何代数
         subtitle: Shanghai Jiao Tong University
         subtitle_zh: 上海交通大学
         date: Sept 2020 – Feb 2023
@@ -92,17 +101,6 @@ sections:
         details_zh:
           - 基于六维共形几何代数表示构建五轴刀具路径的解析 G³ 转角光顺方法，并直接控制轮廓偏差。
           - 建立锥形、鼓形与环形刀具扫掠包络面的统一点对表达，用于高效五轴碰撞检测。
-
-      - title: Aerial Robot Trajectory Planning
-        title_zh: 无人机轨迹规划
-        subtitle: Shanghai Jiao Tong University
-        subtitle_zh: 上海交通大学
-        date: Jul 2019 – Sept 2020
-        date_zh: 2019.07 – 2020.09
-        details:
-          - Developed efficient C³-continuous path planning through sparse waypoints and jerk-constrained velocity planning for dynamically smooth aerial-robot trajectories in cluttered environments.
-        details_zh:
-          - 面向复杂环境中的空中机器人，构建高效的稀疏路点 C³ 连续路径规划与跃度约束速度规划方法。
 
   - name: Journal Articles
     name_zh: 期刊论文
