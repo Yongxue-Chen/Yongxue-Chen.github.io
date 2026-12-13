@@ -4,7 +4,8 @@ test("homepage has clear identity and prose research summary", async ({ page }) 
   await page.goto("/");
   await expect(page.locator(".post-header .post-title")).toHaveText("Yongxue Chen");
   await expect(page.locator(".home-stat")).toHaveCount(0);
-  await expect(page.locator("article .lang-en").first()).toContainText("15 peer-reviewed journal articles");
+  const publications = page.locator(".home-section").filter({ has: page.getByRole("heading", { name: "Selected Publications" }) });
+  await expect(publications.locator("p.lang-en")).toContainText("15 peer-reviewed journal articles");
   await expect(page.locator("article .lang-en").first()).not.toContainText("granted Chinese invention patents");
   await expect(page.locator(".profile img")).toHaveAttribute("alt", /Yongxue Chen|prof_pic/i);
   await expect(page.locator(".home-education .edu-item")).toHaveCount(3);
@@ -12,8 +13,8 @@ test("homepage has clear identity and prose research summary", async ({ page }) 
   await expect(page.locator(".home-section h3 .lang-en").nth(1)).toHaveText("Selected Publications");
   await expect(page.locator(".home-section h3 .lang-en").nth(2)).toHaveText("Selected Awards");
   await expect(page.locator(".home-intro.lang-en")).toContainText("robotics");
-  await expect(page.locator(".home-intro.lang-en")).toContainText("advanced manufacturing");
-  await expect(page.locator(".home-intro.lang-en")).toContainText("hybrid additive-subtractive manufacturing");
+  await expect(page.locator(".home-intro.lang-en")).toContainText("machine learning, and intelligent manufacturing");
+  await expect(page.locator(".home-intro.lang-en")).toContainText("hybrid additive–subtractive manufacturing");
   const profileEmphasisStyle = await page.locator(".home-intro.lang-en strong").first().evaluate((node) => getComputedStyle(node));
   expect(Number(profileEmphasisStyle.fontWeight)).toBeGreaterThanOrEqual(700);
   expect(profileEmphasisStyle.backgroundImage).not.toBe("none");
