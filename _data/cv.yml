@@ -83,11 +83,11 @@ sections:
         subtitle: Shanghai Jiao Tong University
         subtitle_zh: 上海交通大学
         details:
-          - "<strong>2026</strong> · Developed a time-optimal speed planner under jerk limits. It was the fastest among the compared methods on every shared-grid benchmark instance and provides verifiable global optimality guarantees for the discretized problem."
-          - "<strong>Jul 2019 – Sept 2020</strong> · Developed collision-free trajectory planning from sparse waypoints, combining a smooth path with a jerk-constrained speed profile."
+          - "Developed a time-optimal speed planner under jerk limits. It was the fastest among the compared methods on every shared-grid benchmark instance and provides verifiable global optimality guarantees for the discretized problem."
+          - "Developed collision-free trajectory planning from sparse waypoints, combining a smooth path with a jerk-constrained speed profile."
         details_zh:
-          - "<strong>2026</strong> · 开发跃度约束下的时间最优速度规划算法，在相同离散网格的所有对比算例中求解最快，并为离散问题提供可验证的全局最优保证。"
-          - "<strong>2019.07 – 2020.09</strong> · 开发基于稀疏路点的无碰撞轨迹规划方法，结合平滑路径与满足跃度约束的速度曲线。"
+          - "开发跃度约束下的时间最优速度规划算法，在相同离散网格的所有对比算例中求解最快，并为离散问题提供可验证的全局最优保证。"
+          - "开发基于稀疏路点的无碰撞轨迹规划方法，结合平滑路径与满足跃度约束的速度曲线。"
 
       - title: Computational Geometry & Geometric Algebra
         title_zh: 计算几何与几何代数
