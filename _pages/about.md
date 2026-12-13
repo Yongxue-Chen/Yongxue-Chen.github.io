@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: "PhD Candidate · The University of Manchester"
+subtitle: "Final-year PhD Candidate · The University of Manchester"
 
 profile:
   align: right
@@ -49,8 +49,8 @@ My research has two main directions. In **robot motion planning and trajectory o
 <div class="edu-item">
   <div class="edu-degree"><span class="lang-en">PhD in Production and Manufacturing Engineering</span><span class="lang-zh">生产与制造工程，博士</span></div>
   <div class="edu-meta">
-    <span class="lang-en"><strong class="edu-school">Digital Manufacturing Lab, The University of Manchester, UK</strong> &middot; Sept 2023 – Feb 2027 (expected)<br>Supervisor: Prof. Charlie C. L. Wang</span>
-    <span class="lang-zh"><strong class="edu-school">Digital Manufacturing Lab，曼彻斯特大学，英国</strong> &middot; 2023.09 – 2027.02（预计）<br>导师：Charlie C. L. Wang 教授</span>
+    <span class="lang-en"><strong class="edu-school">Digital Manufacturing Lab, The University of Manchester, UK</strong> &middot; Sept 2023 – Mar 2027 (expected)<br>Supervisor: Prof. Charlie C. L. Wang</span>
+    <span class="lang-zh"><strong class="edu-school">Digital Manufacturing Lab，曼彻斯特大学，英国</strong> &middot; 2023.09 – 2027.03（预计）<br>导师：Charlie C. L. Wang 教授</span>
   </div>
 </div>
 
