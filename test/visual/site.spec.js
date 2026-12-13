@@ -135,11 +135,16 @@ test("CV uses a sticky desktop index and places research experience after educat
   const cvCtaTextColor = await page.locator(".cv-section-note a span").first().evaluate((node) => getComputedStyle(node).color);
   expect(cvCtaTextColor).toBe("rgb(255, 255, 255)");
   await expect(page.locator("#journal-articles + .cv-section .cv-entry")).toHaveCount(15);
-  await expect(page.locator("#research-experience + .cv-section .cv-entry")).toHaveCount(4);
-  await expect(page.locator("#research-experience + .cv-section .cv-entry").nth(0).locator("ul.lang-en li")).toHaveCount(2);
-  await expect(page.locator("#research-experience + .cv-section .cv-entry").nth(1).locator("ul.lang-en li")).toHaveCount(3);
-  await expect(page.locator("#research-experience + .cv-section .cv-entry").nth(2).locator("ul.lang-en li")).toHaveCount(2);
-  await expect(page.locator("#research-experience + .cv-section .cv-entry").nth(3).locator("ul.lang-en li")).toHaveCount(1);
+  const researchEntries = page.locator("#research-experience + .cv-section .cv-entry");
+  await expect(researchEntries.locator(".cv-entry-title .lang-en")).toHaveText([
+    "Process Planning for Hybrid Additive–Subtractive Manufacturing",
+    "Robot Trajectory Optimization for Manufacturing",
+    "Path & Velocity Planning",
+    "Computational Geometry & Geometric Algebra",
+  ]);
+  for (const entry of await researchEntries.all()) {
+    await expect(entry.locator("ul.lang-en li")).toHaveCount(2);
+  }
   await expect(page.locator(".cv-nav a.active")).toHaveAttribute("href", "#education");
   await page.locator("#research-experience").evaluate((node) => node.scrollIntoView());
   await expect(page.locator(".cv-nav a.active")).toHaveAttribute("href", "#research-experience");
