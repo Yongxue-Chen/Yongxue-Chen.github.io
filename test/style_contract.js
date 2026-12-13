@@ -35,7 +35,8 @@ requireMatch(home, /Selected Publications/, "The homepage selected-publications 
 requireMatch(home, /Selected Awards/, "The homepage selected-awards heading is missing.");
 requireMatch(home, /class="edu-school"/, "Homepage institutions are not emphasized.");
 requireMatch(home, /\*\*robotics, machine learning, and intelligent manufacturing\*\*/, "The homepage research areas must be emphasized.");
-requireMatch(home, /motion planning, trajectory optimization, and process planning/, "The homepage planning topics are missing.");
+requireMatch(home, /robot motion planning and trajectory optimization/, "The homepage robot planning direction is missing.");
+requireMatch(home, /neural field-based process planning/, "The homepage neural field planning direction is missing.");
 requireMatch(home, /physics-based simulation/, "The homepage research methods must include physics-based simulation.");
 for (const page of [projectsPage, publications, cvPage, lifePage]) {
   if (/^description:/m.test(page)) throw new Error("Primary subpages must not show a description below the title.");

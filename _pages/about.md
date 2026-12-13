@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: "PhD Candidate in Production and Manufacturing Engineering · The University of Manchester"
+subtitle: "PhD Candidate · The University of Manchester"
 
 profile:
   align: right
@@ -27,14 +27,18 @@ latest_posts:
 <div class="home-intro lang-en" markdown="1">
 <p class="home-eyebrow">Research Profile</p>
 
-I am a PhD candidate at the University of Manchester. My research spans **robotics, machine learning, and intelligent manufacturing**, with a focus on motion planning, trajectory optimization, and process planning. I combine neural representations, physics-based simulation, geometric modeling, and numerical optimization to develop planning methods that account for geometric and physical constraints.
+I am a PhD candidate at the University of Manchester. My research spans **robotics, machine learning, and intelligent manufacturing**. I combine neural representations, physics-based simulation, geometric modeling, and numerical optimization to address planning problems with geometric and physical constraints.
+
+My research has two main directions. In **robot motion planning and trajectory optimization**, I develop methods that jointly plan tool orientation, robot configurations, and motion speed. In **hybrid additive–subtractive manufacturing**, I develop neural field-based process planning methods for fabricating complex 3D shapes.
 
 </div>
 
 <div class="home-intro lang-zh" markdown="1">
 <p class="home-eyebrow">研究简介</p>
 
-我是曼彻斯特大学的博士研究生，研究方向涵盖**机器人学、机器学习与智能制造**，重点关注运动规划、轨迹优化和过程规划。我结合神经表示、基于物理的仿真、几何建模与数值优化，研究如何在几何和物理约束下生成可执行的运动轨迹与工艺方案。
+我是曼彻斯特大学的博士研究生，研究方向涵盖**机器人学、机器学习与智能制造**。我结合神经表示、基于物理的仿真、几何建模与数值优化，研究如何求解具有几何和物理约束的规划问题。
+
+我的研究主要有两个方向。在**机器人运动规划与轨迹优化**方面，我研究如何联合规划工具姿态、机器人构型与运动速度。在**增减材混合制造**方面，我研究基于神经场的复杂形状制造过程规划。
 
 </div>
 
@@ -43,7 +47,7 @@ I am a PhD candidate at the University of Manchester. My research spans **roboti
 <h3><span class="lang-en">Education</span><span class="lang-zh">教育背景</span></h3>
 
 <div class="edu-item">
-  <div class="edu-degree"><span class="lang-en">PhD in Production and Manufacturing Engineering</span><span class="lang-zh">生产与制造工程，博士</span></div>
+  <div class="edu-degree"><span class="lang-en">PhD</span><span class="lang-zh">博士</span></div>
   <div class="edu-meta">
     <span class="lang-en"><strong class="edu-school">Digital Manufacturing Lab, The University of Manchester, UK</strong> &middot; Sept 2023 – Feb 2027 (expected)<br>Supervisor: Prof. Charlie C. L. Wang</span>
     <span class="lang-zh"><strong class="edu-school">Digital Manufacturing Lab，曼彻斯特大学，英国</strong> &middot; 2023.09 – 2027.02（预计）<br>导师：Charlie C. L. Wang 教授</span>
@@ -72,8 +76,8 @@ I am a PhD candidate at the University of Manchester. My research spans **roboti
 
 <h3><span class="lang-en">Selected Publications</span><span class="lang-zh">代表性论文</span></h3>
 
-<p class="lang-en">I have authored 15 peer-reviewed journal articles, including papers published in <em>ACM TOG</em> (SIGGRAPH Asia), <em>RCIM</em>, <em>IEEE T-ASE</em>, and <em>CAD</em>.</p>
-<p class="lang-zh">已撰写 15 篇同行评审期刊论文，其中包括发表于 <em>ACM TOG</em> (SIGGRAPH Asia)、<em>RCIM</em>、<em>IEEE T-ASE</em> 和 <em>CAD</em> 的论文。</p>
+<p class="lang-en">I have authored or co-authored 15 peer-reviewed journal articles.</p>
+<p class="lang-zh">迄今已发表 15 篇同行评审期刊论文（含合著）。</p>
 
 <div class="pub-item">
   <a href="https://dl.acm.org/doi/10.1145/3842560">Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing</a>

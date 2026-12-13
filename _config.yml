@@ -9,9 +9,9 @@ last_name: Chen
 contact_note: >
   Feel free to reach out by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Yongxue Chen is a PhD candidate in Production and Manufacturing Engineering at The University of
-  Manchester, working on robotics and advanced manufacturing: motion planning, trajectory
-  optimization, and computational process planning for multi-axis robotic and hybrid
+  Yongxue Chen is a PhD candidate at The University of Manchester. His research spans
+  robotics, machine learning, and intelligent manufacturing, with work on robot motion
+  planning, trajectory optimization, and neural field-based process planning for hybrid
   additive-subtractive manufacturing.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
