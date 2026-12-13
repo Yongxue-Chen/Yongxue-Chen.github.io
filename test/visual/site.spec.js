@@ -52,7 +52,7 @@ test("projects use the requested card rows and embedded videos", async ({ page }
   await page.goto("/projects/");
   await expect(page.locator(".post-header .desc")).toHaveCount(0);
   await expect(page.locator(".project-section")).toHaveCount(4);
-  await expect(page.locator(".project-card")).toHaveCount(8);
+  await expect(page.locator(".project-card")).toHaveCount(9);
   await expect(page.locator(".project-video-trigger")).toHaveCount(3);
   await expect(page.locator(".project-media iframe")).toHaveCount(0);
   await page.locator(".project-video-trigger").first().click();
@@ -69,13 +69,14 @@ test("projects use the requested card rows and embedded videos", async ({ page }
   const columns = await page
     .locator(".project-grid")
     .evaluateAll((nodes) => nodes.map((node) => getComputedStyle(node).gridTemplateColumns.split(" ").length));
-  expect(columns).toEqual([2, 3, 2, 1]);
-  const singleWidthRatio = await page.locator(".project-grid--single").evaluate((grid) => {
-    const card = grid.querySelector(".project-card");
-    return card.getBoundingClientRect().width / grid.getBoundingClientRect().width;
-  });
-  expect(singleWidthRatio).toBeGreaterThan(0.48);
-  expect(singleWidthRatio).toBeLessThan(0.51);
+  expect(columns).toEqual([2, 3, 2, 2]);
+  const planning = page.locator(".project-section").nth(2);
+  await expect(planning.getByRole("heading", { name: "Path & Velocity Planning" })).toBeVisible();
+  await expect(planning.locator(".project-card")).toHaveCount(2);
+  const speedPlanning = planning.locator(".project-card").nth(1);
+  await expect(speedPlanning.getByRole("heading", { name: "Fast Time-Optimal Speed Planning with Jerk Limits" })).toBeVisible();
+  await expect(speedPlanning.getByRole("img", { name: /Optimized path speed/ })).toBeVisible();
+  await expect(speedPlanning.locator(".project-meta, .project-links")).toHaveCount(0);
   const sectionHeadingStyle = await page.locator(".project-section-heading").first().evaluate((node) => getComputedStyle(node));
   expect(sectionHeadingStyle.borderLeftWidth).toBe("4px");
   expect(sectionHeadingStyle.backgroundImage).not.toBe("none");

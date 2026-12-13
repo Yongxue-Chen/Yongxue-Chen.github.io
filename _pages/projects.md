@@ -30,7 +30,6 @@ nav_order: 2
   .project-grid { display: grid; gap: var(--project-gap); }
   .project-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .project-grid--single { grid-template-columns: minmax(0, calc((100% - var(--project-gap)) / 2)); }
   .project-card {
     display: flex; min-width: 0; flex-direction: column; overflow: hidden;
     border: 1px solid var(--site-border); border-radius: 16px;
@@ -108,12 +107,11 @@ nav_order: 2
   }
   @media (max-width: 900px) {
     .project-grid--three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .project-grid--single { grid-template-columns: minmax(0, calc((100% - var(--project-gap)) / 2)); }
   }
   @media (max-width: 640px) {
     .post-header { margin-bottom: 2.2rem !important; }
     .project-section { margin-top: 2.8rem; }
-    .project-grid--two, .project-grid--three, .project-grid--single { grid-template-columns: minmax(0, 1fr); }
+    .project-grid--two, .project-grid--three { grid-template-columns: minmax(0, 1fr); }
     .project-section-heading { align-items: flex-start; }
     .project-section-heading h2 { font-size: 1.28rem; }
   }
@@ -157,11 +155,13 @@ nav_order: 2
           <h3 class="project-title"><span class="lang-en">{{ project.title_en }}</span><span class="lang-zh">{{ project.title_zh }}</span></h3>
           <p class="project-summary lang-en">{{ project.summary_en }}</p>
           <p class="project-summary lang-zh">{{ project.summary_zh }}</p>
-          <div class="project-links">
-          {% for link in project.links %}
-            <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer"><span class="lang-en">{{ link.label_en }}</span><span class="lang-zh">{{ link.label_zh }}</span></a>
-          {% endfor %}
-          </div>
+          {% if project.links and project.links.size > 0 %}
+            <div class="project-links">
+              {% for link in project.links %}
+                <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer"><span class="lang-en">{{ link.label_en }}</span><span class="lang-zh">{{ link.label_zh }}</span></a>
+              {% endfor %}
+            </div>
+          {% endif %}
         </div>
       </article>
     {% endfor %}

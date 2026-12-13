@@ -56,7 +56,6 @@ requireMatch(
 );
 if (/\.cv-nav a \{[\s\S]*?background: var\(--site-surface\)/.test(enhancements)) throw new Error("CV navigation links must not look like cards.");
 requireMatch(projectsPage, /project-grid--{{ section\.layout }}/, "Project cards must use the requested row layouts.");
-if (!projectsPage.includes(".project-grid--single { grid-template-columns: minmax(0, calc((100% - var(--project-gap)) / 2)); }")) throw new Error("The single Project card must remain half width.");
 requireMatch(projectsPage, /project-section-heading[\s\S]*?border-left: 4px solid var\(--global-theme-color\)[\s\S]*?linear-gradient/, "Project section headings need a clear visual hierarchy.");
 requireMatch(projectsData, /video_id: "QE_5t5a_qDg"/, "The inverse-planning project video is missing.");
 requireMatch(projectsData, /poster: "\/assets\/img\/publication_preview\/SIGAsia2025HybridManu\.jpg"/, "The project video poster is missing.");
@@ -68,13 +67,13 @@ requireMatch(projectsData, /https:\/\/youtu\.be\/HE7gqaH4Iv0/, "The field-optimi
 requireMatch(papersBib, /video\s*=\s*\{https:\/\/youtu\.be\/HE7gqaH4Iv0\}/, "The field-optimization publication video link is missing.");
 requireMatch(projectsData, /meta_en: "ACM TOG \(SIGGRAPH Asia 2026\)/, "The first project conference status is missing.");
 requireMatch(projectsData, /Inverse Operation-Based Planning for Hybrid Manufacturing/, "The inverse-operation project title is missing.");
-requireMatch(projectsData, /Trajectory Co-Optimization for Robot-Assisted Manufacturing/, "The trajectory co-optimization section title is missing.");
+requireMatch(projectsData, /Robot Trajectory Optimization for Manufacturing/, "The manufacturing trajectory optimization section title is missing.");
 requireMatch(projectsPage, /project-journal[\s\S]*?white-space: nowrap;/, "Project journal names must remain on one line.");
 requireMatch(projectsPage, /post-header \{ margin-bottom: 3rem !important; \}/, "The Projects title needs more space below it.");
 requireMatch(projectsPage, /\.project-summary \{[\s\S]*?text-align: left;/, "Project summaries must remain left aligned.");
 requireMatch(projectsPage, /aspect-ratio: 4 \/ 3;/, "Project images must keep the shared 4:3 preview ratio.");
 requireMatch(enhancements, /aspect-ratio: 4 \/ 3;/, "Publication images must keep the shared 4:3 preview ratio.");
-if ((projectsData.match(/media_type:/g) || []).length !== 8) throw new Error("The Project page must contain exactly eight cards.");
+if ((projectsData.match(/^      - /gm) || []).length !== 9) throw new Error("The Project page must contain exactly nine cards.");
 if ((projectsData.match(/video_id:/g) || []).length !== 3) throw new Error("The field-optimization, inverse-planning, and T-ASE projects should embed videos.");
 requireMatch(publications, /bibliography --query @\*\[author_type=first\]/, "First-author publications are missing.");
 requireMatch(publications, /bibliography --query @\*\[author_type=co\]/, "Co-authored publications are missing.");
