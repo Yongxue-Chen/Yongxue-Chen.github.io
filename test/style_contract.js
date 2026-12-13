@@ -34,9 +34,9 @@ if (/class="home-stat/.test(home)) throw new Error("Homepage metrics must remain
 requireMatch(home, /Selected Publications/, "The homepage selected-publications heading is missing.");
 requireMatch(home, /Selected Awards/, "The homepage selected-awards heading is missing.");
 requireMatch(home, /class="edu-school"/, "Homepage institutions are not emphasized.");
-requireMatch(home, /\*\*robotics\*\*/, "Robotics emphasis is missing from the homepage profile.");
-requireMatch(home, /\*\*advanced manufacturing\*\*/, "Advanced-manufacturing emphasis is missing from the homepage profile.");
-requireMatch(home, /\*\*hybrid additive-subtractive manufacturing\*\*/, "Hybrid-manufacturing emphasis is missing from the homepage profile.");
+requireMatch(home, /\*\*robotics, machine learning, and intelligent manufacturing\*\*/, "The homepage research areas must be emphasized.");
+requireMatch(home, /motion planning, trajectory optimization, and process planning/, "The homepage planning topics are missing.");
+requireMatch(home, /physics-based simulation/, "The homepage research methods must include physics-based simulation.");
 for (const page of [projectsPage, publications, cvPage, lifePage]) {
   if (/^description:/m.test(page)) throw new Error("Primary subpages must not show a description below the title.");
 }
