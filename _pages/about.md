@@ -76,9 +76,6 @@ My research has two main directions. In **robot motion planning and trajectory o
 
 <h3><span class="lang-en">Selected Publications</span><span class="lang-zh">代表性论文</span></h3>
 
-<p class="lang-en">I have authored or co-authored 15 peer-reviewed journal articles.</p>
-<p class="lang-zh">迄今已发表 15 篇同行评审期刊论文（含合著）。</p>
-
 <div class="pub-item">
   <a href="https://dl.acm.org/doi/10.1145/3842560">Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing</a>
   <div class="pub-authors"><strong>Yongxue Chen</strong>, Tao Liu, Aoran Lyu, Yu Jiang, Neelotpal Dutta, Charlie C. L. Wang</div>
