@@ -18,13 +18,14 @@
 }
 
 @article{chen2026jerklimited,
+  preview   = {../project_preview/TimeOptimalSpeedProfile.png},
   html      = {https://arxiv.org/abs/2612.21150},
   author_type = {first},
   title     = {Fast Jerk-Limited Time-Optimal Path Parameterization with Global Optimality Certificates},
   author    = {Chen, Yongxue and Ding, Ye},
   journal   = {arXiv:2612.21150},
   year      = {2026},
-  abstract  = {We solve the nonconvex time-optimal path parameterization problem under jerk limits with a direct interior-point method. The solver multipliers yield a lower bound on travel time and a global optimality test for the discretized problem. Benchmarks on 240 six-axis instances and experiments on a UR10e robot evaluate solver speed, certificate tightness, and trajectory tracking.},
+  abstract  = {Time-optimal path parameterization with jerk limits is nonconvex: existing methods approximate jerk constraints or rely on slow general-purpose solvers. Exploiting the fact that every discretized constraint couples at most three consecutive squared-speed samples, we develop a direct solver and an optimality certificate. First, a feasible primal-dual interior-point method solves the nonconvex problem via pentadiagonal Newton systems in O(Nm) time per iteration (N samples, m axes), initialized from a scaled lattice-based bound omitting upper jerk limits. Second, a closed-form multiplier map produces dual variables of a known convex relaxation, yielding an O(Nm) lower bound on optimal travel time without solving the relaxation, plus a pointwise sign test for global optimality and relaxation exactness. Against eight published methods and two nonlinear solvers on 240 six-axis instances with velocity, acceleration, jerk, and torque limits, ours is fastest on every shared-grid instance (2.2–3.3× median speedup over the fastest baseline) with equal or shorter travel times on matching discretizations. The closed-form certificate proves optimality of the discretized problem within a 10⁻⁶ relative gap on 98% of instances, and local repair certifies the remainder to 3.6 × 10⁻⁷. UR10e hardware experiments confirm direct executability with sub-milliradian joint tracking error.},
   abbr      = {arXiv}
 }
 
