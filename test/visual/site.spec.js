@@ -76,7 +76,7 @@ test("projects use the requested card rows and embedded videos", async ({ page }
   await expect(planning.locator(".project-card")).toHaveCount(2);
   const speedPlanning = planning.locator(".project-card").first();
   await expect(speedPlanning.getByRole("heading", { name: "Fast Time-Optimal Speed Planning with Jerk Limits" })).toBeVisible();
-  await expect(speedPlanning.getByRole("img", { name: /Optimized path speed/ })).toBeVisible();
+  await expect(speedPlanning.getByRole("img", { name: /Solver runtime versus travel-time excess/ })).toBeVisible();
   await expect(speedPlanning.locator(".project-meta .lang-en")).toHaveText("2026Shanghai Jiao Tong University");
   await expect(speedPlanning.locator(".project-meta .lang-zh")).toHaveText("2026上海交通大学");
   await expect(speedPlanning.getByRole("link", { name: "arXiv" })).toHaveAttribute("href", "https://arxiv.org/abs/2612.21150");
