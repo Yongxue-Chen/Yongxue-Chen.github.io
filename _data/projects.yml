@@ -107,9 +107,9 @@ sections:
     layout: "two"
     projects:
       - media_type: "image"
-        media: "/assets/img/project_preview/TimeOptimalSpeedProfile.png"
+        media: "/assets/img/project_preview/JerkLimitedTOPPComparison.png"
         media_class: "project-media-contain"
-        alt: "Optimized path speed and normalized joint velocity, acceleration, jerk, and torque along the path"
+        alt: "Solver runtime versus travel-time excess for kinematic and torque-limited benchmarks"
         meta_en: "2026 · Shanghai Jiao Tong University"
         meta_zh: "2026 · 上海交通大学"
         title_en: "Fast Time-Optimal Speed Planning with Jerk Limits"
