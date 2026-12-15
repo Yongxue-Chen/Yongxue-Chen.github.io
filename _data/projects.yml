@@ -117,6 +117,9 @@ sections:
         summary_en: "The algorithm computes time-optimal speed profiles under jerk limits. It was the fastest among the methods compared on every benchmark instance evaluated on the same discretization grid, and provides verifiable global optimality guarantees for the discretized problem."
         summary_zh: "该算法在跃度约束下求解时间最优速度曲线。在使用相同离散网格的所有对比算例中，求解速度均为最快，并为离散优化问题提供可验证的全局最优保证。"
         links:
+          - label_en: "Project"
+            label_zh: "主页"
+            url: "https://me.semperlearn.com/jerk-limited-topp/"
           - label_en: "arXiv"
             label_zh: "arXiv"
             url: "https://arxiv.org/abs/2612.21150"
