@@ -24,11 +24,11 @@ test("publications use one consistent collapsible layout", async ({ page }) => {
   await page.goto("/publications/");
   await expect(page.locator(".post-header .desc")).toHaveCount(0);
   const entries = page.locator(".publications ol.bibliography li");
-  await expect(entries).toHaveCount(15);
+  await expect(entries).toHaveCount(16);
   const abstracts = page.locator(".publications .abstract.hidden");
-  await expect(abstracts).toHaveCount(15);
+  await expect(abstracts).toHaveCount(16);
   for (const abstract of await abstracts.all()) await expect(abstract).toBeHidden();
-  await expect(page.locator(".links a.abstract.btn")).toHaveCount(15);
+  await expect(page.locator(".links a.abstract.btn")).toHaveCount(16);
   await expect(page.locator(".links a.abstract.btn .lang-en").first()).toHaveText("Abstract");
   const paperLinks = page.locator(".publications .links a.btn", { hasText: "Paper" });
   await expect(paperLinks.first()).toHaveAttribute("target", "_blank");
@@ -81,7 +81,7 @@ test("projects use the requested card rows and embedded videos", async ({ page }
   await expect(speedPlanning.getByRole("img", { name: /Optimized path speed/ })).toBeVisible();
   await expect(speedPlanning.locator(".project-meta .lang-en")).toHaveText("2026Shanghai Jiao Tong University");
   await expect(speedPlanning.locator(".project-meta .lang-zh")).toHaveText("2026上海交通大学");
-  await expect(speedPlanning.locator(".project-links")).toHaveCount(0);
+  await expect(speedPlanning.getByRole("link", { name: "arXiv" })).toHaveAttribute("href", "https://arxiv.org/abs/2612.21150");
   await expect(speedPlanning.locator(".project-summary.lang-en")).toContainText("verifiable global optimality guarantees");
   const sectionHeadingStyle = await page.locator(".project-section-heading").first().evaluate((node) => getComputedStyle(node));
   expect(sectionHeadingStyle.borderLeftWidth).toBe("4px");
