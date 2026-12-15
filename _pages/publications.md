@@ -34,7 +34,7 @@ nav_order: 3
 
 <div class="publications">
 
-<h2 class="pub-group-title"><span class="lang-en">First-author journal articles</span><span class="lang-zh">第一作者期刊论文</span></h2>
+<h2 class="pub-group-title"><span class="lang-en">First-author publications</span><span class="lang-zh">第一作者论文</span></h2>
 
 {% bibliography --query @*[author_type=first] %}
 
