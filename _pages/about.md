@@ -89,6 +89,12 @@ My research has two main directions. In **robot motion planning and trajectory o
 </div>
 
 <div class="pub-item">
+  <a href="https://arxiv.org/abs/2612.21150">Fast Jerk-Limited Time-Optimal Path Parameterization with Global Optimality Certificates</a>
+  <div class="pub-authors"><strong>Yongxue Chen</strong>, Ye Ding</div>
+  <div class="pub-venue">arXiv:2612.21150 &middot; 2026</div>
+</div>
+
+<div class="pub-item">
   <a href="https://doi.org/10.1145/3763355">Can Any Model Be Fabricated? Inverse Operation Based Planning for Hybrid Additive-Subtractive Manufacturing</a>
   <div class="pub-authors"><strong>Yongxue Chen</strong>, Tao Liu, Yuming Huang, Weiming Wang, Tianyu Zhang, Kun Qian, Zikang Shi, Charlie C. L. Wang</div>
   <div class="pub-venue">
