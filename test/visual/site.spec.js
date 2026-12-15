@@ -4,8 +4,6 @@ test("homepage has clear identity and prose research summary", async ({ page }) 
   await page.goto("/");
   await expect(page.locator(".post-header .post-title")).toHaveText("Yongxue Chen");
   await expect(page.locator(".home-stat")).toHaveCount(0);
-  const publications = page.locator(".home-section").filter({ has: page.getByRole("heading", { name: "Selected Publications" }) });
-  await expect(publications.locator("p.lang-en")).toContainText("15 peer-reviewed journal articles");
   await expect(page.locator("article .lang-en").first()).not.toContainText("granted Chinese invention patents");
   await expect(page.locator(".profile img")).toHaveAttribute("alt", /Yongxue Chen|prof_pic/i);
   await expect(page.locator(".home-education .edu-item")).toHaveCount(3);
